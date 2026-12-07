@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "batch_size": 128,
+  "epochs": 30,
+  "train_size": 45000,
+  "val_size": 5000,
+  "loss": "CrossEntropyLoss",
+  "architecture": "32x32x3 -> Conv(3,32,3) -> ReLU -> MaxPool -> Conv(32,64,3) -> ReLU -> MaxPool -> Flatten -> Linear(4096,10)",
+  "trainable_layers": 3,
+  "normalisation": {
+    "mean": [
+      0.4916557112949347,
+      0.4823340478622004,
+      0.44667923117510894
+    ],
+    "std": [
+      0.247081157571717,
+      0.24350869346103443,
+      0.2615806621675123
+    ]
+  },
+  "optimiser": {
+    "name": "Adam lr=1e-4",
+    "class": "Adam",
+    "settings": {
+      "lr": 0.0001
+    }
+  }
+}
