@@ -1,0 +1,230 @@
+{
+  "W1": {
+    "variation_id": "W1",
+    "group": "Width",
+    "name": "Width 1 (Narrow: 16->32)",
+    "short_label": "W1: 16->32",
+    "stages": [
+      [
+        16
+      ],
+      [
+        32
+      ]
+    ],
+    "conv_layers": 2,
+    "parameter_count": 25578,
+    "macs_per_image": 1642496,
+    "receptive_field_px": 10,
+    "best_epoch": 30,
+    "final_epoch_train_loss": 0.9824092701276144,
+    "train": {
+      "loss": 0.9724887104246351,
+      "accuracy": 66.55333333333333
+    },
+    "validation": {
+      "loss": 1.0584011800765991,
+      "accuracy": 63.660000000000004
+    },
+    "test": {
+      "loss": 1.0536582899093627,
+      "accuracy": 63.53
+    },
+    "train_minus_test_accuracy_gap": 3.0233333333333263,
+    "train_minus_val_accuracy_gap": 2.8933333333333238,
+    "mean_epoch_seconds": 3.4797764333333663,
+    "median_epoch_seconds": 3.3671204500005842,
+    "total_training_seconds": 104.393293000001,
+    "device": "cuda"
+  },
+  "W2": {
+    "variation_id": "W2",
+    "group": "Width",
+    "name": "Width 2 (Baseline: 32->64)",
+    "short_label": "W2: 32->64 (Base)",
+    "stages": [
+      [
+        32
+      ],
+      [
+        64
+      ]
+    ],
+    "conv_layers": 2,
+    "parameter_count": 60362,
+    "macs_per_image": 5644288,
+    "receptive_field_px": 10,
+    "best_epoch": 29,
+    "final_epoch_train_loss": 0.7986299443350898,
+    "train": {
+      "loss": 0.7833109056472778,
+      "accuracy": 73.5
+    },
+    "validation": {
+      "loss": 0.9416572004318238,
+      "accuracy": 67.82000000000001
+    },
+    "test": {
+      "loss": 0.9384633092880249,
+      "accuracy": 67.78
+    },
+    "train_minus_test_accuracy_gap": 5.719999999999999,
+    "train_minus_val_accuracy_gap": 5.679999999999993,
+    "mean_epoch_seconds": 4.191865413333471,
+    "median_epoch_seconds": 4.153158849999272,
+    "total_training_seconds": 125.75596240000414,
+    "device": "cuda"
+  },
+  "W3": {
+    "variation_id": "W3",
+    "group": "Width",
+    "name": "Width 3 (Wide: 64->128)",
+    "short_label": "W3: 64->128",
+    "stages": [
+      [
+        64
+      ],
+      [
+        128
+      ]
+    ],
+    "conv_layers": 2,
+    "parameter_count": 157578,
+    "macs_per_image": 20725760,
+    "receptive_field_px": 10,
+    "best_epoch": 30,
+    "final_epoch_train_loss": 0.5832665503660838,
+    "train": {
+      "loss": 0.5501591498904758,
+      "accuracy": 81.92888888888888
+    },
+    "validation": {
+      "loss": 0.8519455052375794,
+      "accuracy": 70.89999999999999
+    },
+    "test": {
+      "loss": 0.8365701881408691,
+      "accuracy": 72.04
+    },
+    "train_minus_test_accuracy_gap": 9.888888888888872,
+    "train_minus_val_accuracy_gap": 11.028888888888886,
+    "mean_epoch_seconds": 8.607438510000065,
+    "median_epoch_seconds": 8.444473600000492,
+    "total_training_seconds": 258.22315530000196,
+    "device": "cuda"
+  },
+  "D1": {
+    "variation_id": "D1",
+    "group": "Depth",
+    "name": "Depth 1 (Shallow, 1 conv: 32)",
+    "short_label": "D1: 1 Conv (32)",
+    "stages": [
+      [
+        32
+      ],
+      []
+    ],
+    "conv_layers": 1,
+    "parameter_count": 21386,
+    "macs_per_image": 905216,
+    "receptive_field_px": 6,
+    "best_epoch": 30,
+    "final_epoch_train_loss": 1.0332180926852756,
+    "train": {
+      "loss": 1.0197744665357802,
+      "accuracy": 65.74666666666667
+    },
+    "validation": {
+      "loss": 1.109078112411499,
+      "accuracy": 61.760000000000005
+    },
+    "test": {
+      "loss": 1.0927665779113769,
+      "accuracy": 62.339999999999996
+    },
+    "train_minus_test_accuracy_gap": 3.4066666666666734,
+    "train_minus_val_accuracy_gap": 3.9866666666666646,
+    "mean_epoch_seconds": 3.8173546866664765,
+    "median_epoch_seconds": 3.648873750000348,
+    "total_training_seconds": 114.5206405999943,
+    "device": "cuda"
+  },
+  "D2": {
+    "variation_id": "D2",
+    "group": "Depth",
+    "name": "Depth 2 (Baseline, 2 conv: 32->64)",
+    "short_label": "D2: 2 Conv (Base)",
+    "stages": [
+      [
+        32
+      ],
+      [
+        64
+      ]
+    ],
+    "conv_layers": 2,
+    "parameter_count": 60362,
+    "macs_per_image": 5644288,
+    "receptive_field_px": 10,
+    "best_epoch": 29,
+    "final_epoch_train_loss": 0.7986299443350898,
+    "train": {
+      "loss": 0.7833109056472778,
+      "accuracy": 73.5
+    },
+    "validation": {
+      "loss": 0.9416572004318238,
+      "accuracy": 67.82000000000001
+    },
+    "test": {
+      "loss": 0.9384633092880249,
+      "accuracy": 67.78
+    },
+    "train_minus_test_accuracy_gap": 5.719999999999999,
+    "train_minus_val_accuracy_gap": 5.679999999999993,
+    "mean_epoch_seconds": 4.191865413333471,
+    "median_epoch_seconds": 4.153158849999272,
+    "total_training_seconds": 125.75596240000414,
+    "device": "cuda"
+  },
+  "D3": {
+    "variation_id": "D3",
+    "group": "Depth",
+    "name": "Depth 3 (Deep, 4 conv: 32->32->64->64)",
+    "short_label": "D3: 4 Conv (Deep)",
+    "stages": [
+      [
+        32,
+        32
+      ],
+      [
+        64,
+        64
+      ]
+    ],
+    "conv_layers": 4,
+    "parameter_count": 106538,
+    "macs_per_image": 24518656,
+    "receptive_field_px": 16,
+    "best_epoch": 30,
+    "final_epoch_train_loss": 0.6926877743509081,
+    "train": {
+      "loss": 0.6645203137609694,
+      "accuracy": 77.41333333333333
+    },
+    "validation": {
+      "loss": 0.8513145932197571,
+      "accuracy": 70.0
+    },
+    "test": {
+      "loss": 0.8588397510528565,
+      "accuracy": 70.38
+    },
+    "train_minus_test_accuracy_gap": 7.033333333333331,
+    "train_minus_val_accuracy_gap": 7.413333333333327,
+    "mean_epoch_seconds": 10.075533093333433,
+    "median_epoch_seconds": 9.717493750000358,
+    "total_training_seconds": 302.265992800003,
+    "device": "cuda"
+  }
+}
