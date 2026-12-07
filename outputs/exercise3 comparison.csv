@@ -1,0 +1,5 @@
+Model / Technique,Dropout,Data Augmentation,Best Epoch,Train Loss,Val Loss,Test Loss,Train Accuracy (%),Val Accuracy (%),Test Accuracy (%),Train - Test Gap (%),Parameters
+Baseline CNN,0.0,No,29,0.7833,0.9417,0.9385,73.5,67.82,67.78,5.72,60362
+CNN + Dropout (p=0.5),0.5,No,30,0.8289,0.9221,0.9213,72.2911,68.14,68.5,3.7911,60362
+CNN + Data Augmentation,0.0,Yes,30,0.9659,0.9932,0.9876,67.0911,65.72,66.05,1.0411,60362
+CNN + Dropout + Augmentation,0.5,Yes,28,0.9926,1.0095,1.0003,66.2667,65.08,66.0,0.2667,60362

@@ -1,0 +1,94 @@
+{
+  "Baseline CNN": {
+    "name": "Baseline CNN",
+    "dropout_rate": 0.0,
+    "data_augmentation": false,
+    "parameter_count": 60362,
+    "best_epoch": 29,
+    "train": {
+      "loss": 0.7833109056472778,
+      "accuracy": 73.5
+    },
+    "validation": {
+      "loss": 0.9416572004318238,
+      "accuracy": 67.82000000000001
+    },
+    "test": {
+      "loss": 0.9384633092880249,
+      "accuracy": 67.78
+    },
+    "train_minus_test_accuracy_gap": 5.719999999999999,
+    "train_minus_val_accuracy_gap": 5.679999999999993,
+    "total_training_seconds": 398.3466428999982,
+    "device": "cuda"
+  },
+  "CNN + Dropout (p=0.5)": {
+    "name": "CNN + Dropout (p=0.5)",
+    "dropout_rate": 0.5,
+    "data_augmentation": false,
+    "parameter_count": 60362,
+    "best_epoch": 30,
+    "train": {
+      "loss": 0.828918735716078,
+      "accuracy": 72.2911111111111
+    },
+    "validation": {
+      "loss": 0.9221112694740295,
+      "accuracy": 68.14
+    },
+    "test": {
+      "loss": 0.9213270463943481,
+      "accuracy": 68.5
+    },
+    "train_minus_test_accuracy_gap": 3.791111111111107,
+    "train_minus_val_accuracy_gap": 4.151111111111106,
+    "total_training_seconds": 144.55319119999513,
+    "device": "cuda"
+  },
+  "CNN + Data Augmentation": {
+    "name": "CNN + Data Augmentation",
+    "dropout_rate": 0.0,
+    "data_augmentation": true,
+    "parameter_count": 60362,
+    "best_epoch": 30,
+    "train": {
+      "loss": 0.9658680625915528,
+      "accuracy": 67.09111111111112
+    },
+    "validation": {
+      "loss": 0.9931685634613037,
+      "accuracy": 65.72
+    },
+    "test": {
+      "loss": 0.987636915588379,
+      "accuracy": 66.05
+    },
+    "train_minus_test_accuracy_gap": 1.041111111111121,
+    "train_minus_val_accuracy_gap": 1.3711111111111194,
+    "total_training_seconds": 162.04772800000683,
+    "device": "cuda"
+  },
+  "CNN + Dropout + Augmentation": {
+    "name": "CNN + Dropout + Augmentation",
+    "dropout_rate": 0.5,
+    "data_augmentation": true,
+    "parameter_count": 60362,
+    "best_epoch": 28,
+    "train": {
+      "loss": 0.9926018262227376,
+      "accuracy": 66.26666666666667
+    },
+    "validation": {
+      "loss": 1.0095069654464721,
+      "accuracy": 65.08
+    },
+    "test": {
+      "loss": 1.0002685569763183,
+      "accuracy": 66.0
+    },
+    "train_minus_test_accuracy_gap": 0.2666666666666657,
+    "train_minus_val_accuracy_gap": 1.1866666666666674,
+    "total_training_seconds": 159.160489099997,
+    "device": "cuda"
+  }
+}
